@@ -17,11 +17,9 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 9. Provide a clear button to reset the calculator.
 10. Test the calculator with different arithmetic operations.
 
-## PROGRAM
-
-
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 205228" src="https://github.com/user-attachments/assets/4e49cd2e-f8ba-437c-a5d9-cf23e26e2dd8" />
 
 
 ## RESULT
